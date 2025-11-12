@@ -1,0 +1,16 @@
+{
+  "name": "oasis-dorme",
+  "version": "1.0.0",
+  "description": "Oásis Dorme - adaptação católica do clássico Cidade Dorme",
+  "main": "public/app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "firebase serve",
+    "build": "echo \"No build needed for vanilla JS\"",
+    "deploy": "firebase deploy"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  }
+}
